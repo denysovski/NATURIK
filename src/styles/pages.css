@@ -1799,10 +1799,10 @@ html.is-routing .fab { opacity: 0; transform: translateY(14px) scale(0.7); }
 /* manifesto copy is drawn above the 3D blob (readable black on green where they meet) */
 .manifesto .index-num, .manifesto__text, .manifesto__cols, .manifesto__social { position: relative; z-index: 1; }
 @media (max-width: 819px) {
-  /* floating social button and the sticky buy bar sit side by side, never on top of each other */
-  .m-cta { left: 86px; }
-  /* the last lines of every page clear the floating social button */
-  .footer-bottom { padding-bottom: 96px; }
+  /* no floating social button on phones: the same links are in the footer, and the buy bar gets the full width */
+  .fab { display: none; }
+  .m-cta { left: 12px; }
+  .footer-bottom { padding-bottom: 32px; }
   /* lookbook notes get a column wide enough for their lines (they ran under the next photo) */
   .look-col--above, .look-col--below { min-width: 196px; }
   .look-col .look-note { max-width: none !important; }

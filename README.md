@@ -84,7 +84,7 @@ The homepage tells the story of the jacket from top to bottom. Each section has 
 
 | | | |
 |:---:|:---:|:---:|
-| <img src="docs/screens/m-hero.jpg" width="230" alt="Mobile hero"><br><sub>Hero</sub> | <img src="docs/screens/m-live-count.jpg" width="230" alt="Mobile live count"><br><sub>Live count</sub> | <img src="docs/screens/m-who.jpg" width="230" alt="Mobile 3D cards"><br><sub>Who it's for, 3D</sub> |
+| <img src="docs/screens/m-hero.jpg" width="230" alt="Mobile hero"><br><sub>Hero</sub> | <img src="docs/screens/m-live-count.jpg" width="230" alt="Mobile live count"><br><sub>Live count</sub> | <img src="docs/screens/m-who.jpg" width="230" alt="Mobile studio message"><br><sub>Who we are</sub> |
 | <img src="docs/screens/m-clock.jpg" width="230" alt="Mobile clock"><br><sub>Who showed up</sub> | <img src="docs/screens/m-product.jpg" width="230" alt="Mobile product"><br><sub>Product</sub> | <img src="docs/screens/m-contact.jpg" width="230" alt="Mobile contact"><br><sub>Contact</sub> |
 
 ---
